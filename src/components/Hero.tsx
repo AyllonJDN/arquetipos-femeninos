@@ -103,7 +103,7 @@ export default function Hero() {
             Universidad San Ignacio de Loyola · Facultad de Comunicación · Lima, 2026
           </motion.p>
           <motion.a
-            href="#introduccion"
+            href="#objetivos"
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.5 }}
@@ -117,7 +117,7 @@ export default function Hero() {
       </div>
 
       <a
-        href="#introduccion"
+        href="#objetivos"
         aria-label="Bajar a la introducción"
         className="hidden sm:flex absolute bottom-24 left-1/2 -translate-x-1/2 flex-col items-center gap-1 text-white/50 hover:text-white transition-colors animate-bob"
       >

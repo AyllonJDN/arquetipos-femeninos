@@ -1,5 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import ProblemasObjetivos from "@/components/ProblemasObjetivos";
+import Referencias from "@/components/Referencias";
 import Introduccion from "@/components/Introduccion";
 import Justificacion from "@/components/Justificacion";
 import MarcoTeorico from "@/components/MarcoTeorico";
@@ -18,6 +20,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <ProblemasObjetivos />
         <Introduccion />
         <Justificacion />
         <MarcoTeorico />
@@ -28,6 +31,7 @@ export default function Home() {
         <Discusion />
         <Hipotesis />
         <Conclusiones />
+        <Referencias />
       </main>
       <Footer />
     </>

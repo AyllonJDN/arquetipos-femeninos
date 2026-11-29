@@ -86,6 +86,19 @@ const variables = [
   },
 ];
 
+const antecedentes = [
+  { a: "Alarcón-Llontop et al.", y: "2025", ambito: "Series peruanas · 2023", t: "Más personajes femeninos, aún condicionados por estereotipos y límites narrativos." },
+  { a: "Bartoletti", y: "2026", ambito: "Superheroínas", t: "Las figuras representan poder y autonomía, pero siguen atadas a imaginarios tradicionales." },
+  { a: "Morejón-Llamas", y: "2025", ambito: "Serie de EE. UU.", t: "The Bold Type: personajes más independientes, aún ligados a la belleza y el consumo." },
+  { a: "Weber, Sadler y Mengelkamp", y: "2025", ambito: "TikTok", t: "Los videos “That Girl” reducen la satisfacción corporal y el ánimo de mujeres jóvenes." },
+  { a: "Jermyn", y: "2026", ambito: "Serie británica", t: "The Change rompe con el modelo de la mujer madura en declive." },
+  { a: "Shaikh y Ghalian", y: "2025", ambito: "Cine de Bollywood", t: "La ira y la resistencia como formas de autonomía femenina." },
+  { a: "Gómez Bellido y Martínez García", y: "2026", ambito: "Cine español", t: "Avances en diversidad, pero persisten estereotipos." },
+  { a: "Werman", y: "2025", ambito: "Teatro peruano", t: "Interior F deconstruye los arquetipos femeninos convencionales." },
+  { a: "Morales Pino", y: "2022", ambito: "Novela", t: "Blanca Sol y La muñeca: feminidades antinormativas y tensiones con el patriarcado." },
+  { a: "Bobaru", y: "2025", ambito: "Literatura", t: "Acker, Carter y Atwood redefinen el viaje de la heroína." },
+];
+
 export default function MarcoTeorico() {
   const [activo, setActivo] = useState(0);
   const actual = entradas[activo];
@@ -197,6 +210,33 @@ export default function MarcoTeorico() {
                     </motion.li>
                   ))}
                 </ul>
+              </GlowCard>
+            </Reveal>
+          ))}
+        </div>
+
+        <Reveal>
+          <p className="text-xs uppercase tracking-[0.2em] text-acento font-semibold mt-24 mb-2 text-center">
+            Antecedentes de la investigación
+          </p>
+          <h3 className="font-serif font-semibold text-xl text-white mb-10 text-center">
+            Diez estudios sobre arquetipos y representación femenina
+          </h3>
+        </Reveal>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {antecedentes.map((x, i) => (
+            <Reveal key={x.a + x.y} direction="up" delay={(i % 3) * 0.08}>
+              <GlowCard
+                tone="dark"
+                className="bg-white/[0.04] border border-white/10 hover:border-acento/50 rounded-2xl p-5 h-full hover:-translate-y-1"
+              >
+                <span className="inline-block text-[11px] px-2.5 py-0.5 rounded-full bg-acento/30 text-white/90 mb-3">
+                  {x.ambito}
+                </span>
+                <p className="font-serif font-semibold text-white leading-snug">
+                  {x.a} <span className="text-acento">({x.y})</span>
+                </p>
+                <p className="text-sm text-white/70 leading-relaxed mt-2">{x.t}</p>
               </GlowCard>
             </Reveal>
           ))}

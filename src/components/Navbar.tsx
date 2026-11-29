@@ -6,6 +6,7 @@ import { Menu, X } from "lucide-react";
 
 const links = [
   { href: "#inicio", label: "Inicio" },
+  { href: "#objetivos", label: "Objetivos" },
   { href: "#introduccion", label: "Introducción" },
   { href: "#justificacion", label: "Justificación" },
   { href: "#marco-teorico", label: "Marco teórico" },
@@ -16,6 +17,7 @@ const links = [
   { href: "#discusion", label: "Discusión" },
   { href: "#hipotesis", label: "Hipótesis" },
   { href: "#conclusiones", label: "Conclusiones" },
+  { href: "#referencias", label: "Referencias" },
 ];
 
 export default function Navbar() {
@@ -65,10 +67,11 @@ export default function Navbar() {
           className="font-serif font-semibold text-sm sm:text-base tracking-wide whitespace-nowrap mr-4"
           onClick={() => setOpen(false)}
         >
-          Arquetipos Femeninos
+          <span className="2xl:hidden">AF</span>
+          <span className="hidden 2xl:inline">Arquetipos Femeninos</span>
         </a>
 
-        <ul className="hidden lg:flex items-center gap-4 xl:gap-5 text-[13px]">
+        <ul className="hidden xl:flex items-center gap-3.5 text-[13px]">
           {links.map((link) => (
             <li key={link.href}>
               <a
@@ -86,7 +89,7 @@ export default function Navbar() {
         <button
           type="button"
           aria-label={open ? "Cerrar menú" : "Abrir menú"}
-          className="lg:hidden p-2"
+          className="xl:hidden p-2"
           onClick={() => setOpen((v) => !v)}
         >
           {open ? <X size={22} /> : <Menu size={22} />}
@@ -94,7 +97,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <ul className="lg:hidden bg-marino border-t border-white/10 px-4 pb-4 flex flex-col gap-3 text-sm">
+        <ul className="xl:hidden bg-marino border-t border-white/10 px-4 pb-4 flex flex-col gap-3 text-sm">
           {links.map((link) => (
             <li key={link.href}>
               <a

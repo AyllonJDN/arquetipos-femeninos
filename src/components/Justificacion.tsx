@@ -37,7 +37,7 @@ const palabras = [
 
 export default function Justificacion() {
   return (
-    <section id="justificacion" className="relative bg-white pt-20 pb-32 px-6 sm:px-8">
+    <section id="justificacion" className="relative bg-claro pt-20 pb-32 px-6 sm:px-8">
       <div className="max-w-5xl mx-auto">
         <SectionHeading
           eyebrow="Problema y justificación"
@@ -69,7 +69,7 @@ export default function Justificacion() {
             const Icon = t.icon;
             return (
               <Reveal key={t.title} direction={i % 2 === 0 ? "left" : "right"} delay={i * 0.08}>
-                <GlowCard className="bg-claro rounded-2xl p-6 h-full border border-marino/5 hover:border-acento/30 hover:-translate-y-1 hover:shadow-lg hover:shadow-acento/10">
+                <GlowCard className="bg-white rounded-2xl p-6 h-full border border-marino/5 hover:border-acento/30 hover:-translate-y-1 hover:shadow-lg hover:shadow-acento/10">
                   <div className="w-11 h-11 rounded-xl bg-marino flex items-center justify-center mb-4">
                     <Icon className="text-white" size={20} />
                   </div>
@@ -89,7 +89,7 @@ export default function Justificacion() {
             {palabras.map((p) => (
               <span
                 key={p}
-                className="text-xs sm:text-sm px-3 py-1 rounded-full bg-claro text-marino border border-marino/10 hover:bg-acento hover:text-white hover:border-acento transition-colors duration-300"
+                className="text-xs sm:text-sm px-3 py-1 rounded-full bg-white text-marino border border-marino/10 hover:bg-acento hover:text-white hover:border-acento transition-colors duration-300"
               >
                 {p}
               </span>

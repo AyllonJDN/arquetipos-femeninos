@@ -26,23 +26,6 @@ const limitaciones = [
   "Interpretación realizada solo por la autora",
 ];
 
-const referencias = [
-  "Alarcón-Llontop, L.-R., Antón-Chávez, A., y Clavijo-Correa, J. (2025). Presencia de mujeres en series de ficción televisiva peruanas (2023): Desafíos narrativos de la representación femenina. Comunicación y Medios, 34(51), 149–161. https://doi.org/10.5354/0719-1529.2025.76182",
-  "Ang, I. (1985). Watching Dallas: Soap opera and the melodramatic imagination. Methuen.",
-  "Barthes, R. (1977). Image, music, text. Fontana Press.",
-  "Braun, V., y Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77–101.",
-  "Casetti, F., y Di Chio, F. (1991). Cómo analizar un film. Paidós.",
-  "De Certeau, M. (1996). La invención de lo cotidiano: Artes de hacer. Universidad Iberoamericana.",
-  "Garrido, R., y Zaptsi, A. (2021). Archetypes, Me Too, Time’s Up and the representation of diverse women on TV. Comunicar, 29(68). https://doi.org/10.3916/C68-2021-02",
-  "Gómez Bellido, M., y Martínez García, Á. (2026). Mujeres y arquetipos. Análisis crítico del papel de los personajes femeninos en el cine español del primer trimestre de 2023. Oceánide, 18, 18–27. https://doi.org/10.37668/oceanide.v18i.155",
-  "Hall, S. (1980). Encoding/decoding. En S. Hall, D. Hobson, A. Lowe y P. Willis (Eds.), Culture, media, language (pp. 128–138). Hutchinson.",
-  "Jenkins, H. (2008). Convergence culture: La cultura de la convergencia de los medios de comunicación. Paidós.",
-  "Jung, C. G. (1964). El hombre y sus símbolos. Paidós.",
-  "Livingstone, S. (1998). Making sense of television: The psychology of audience interpretation (2.ª ed.). Routledge.",
-  "Maguiña-Ballón, A., y Chávez-Somoza, A. R. (2024). La percepción de los comportamientos tóxicos influidos por las expectativas románticas de la ficción. Revista Contacto, 4(2), 17–35. https://doi.org/10.48204/contacto.v4n2.6667",
-  "Martín-Barbero, J. (1987). De los medios a las mediaciones: Comunicación, cultura y hegemonía. Editorial Gustavo Gili.",
-  "Morley, D. (1996). Televisión, audiencias y estudios culturales. Amorrortu.",
-];
 
 function Nodo({
   children,
@@ -242,23 +225,8 @@ export default function Conclusiones() {
           </div>
         </Reveal>
 
-        <Reveal delay={0.1}>
-          <details className="group border-t border-white/10 pt-6">
-            <summary className="cursor-pointer list-none flex items-center justify-between text-xs uppercase tracking-wide text-white/50 hover:text-white/80 font-semibold transition-colors">
-              <span>Referencias citadas ({referencias.length})</span>
-              <span className="text-lg leading-none transition-transform duration-300 group-open:rotate-45">+</span>
-            </summary>
-            <ul className="mt-4 text-xs text-white/45 space-y-2 leading-relaxed">
-              {referencias.map((r) => (
-                <li key={r} className="pl-4 -indent-4">
-                  {r}
-                </li>
-              ))}
-            </ul>
-          </details>
-        </Reveal>
       </div>
-      <SectionDivider fill="#081a2c" />
+      <SectionDivider fill="#ffffff" />
     </section>
   );
 }

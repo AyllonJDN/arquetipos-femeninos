@@ -20,11 +20,12 @@ const items: Item[] = [
     clave: "general",
     corto: "General",
     cima: "Recepción activa y negociada, distinta según la producción (serie frente a película).",
-    teoria: ["Hall (1980): el público decodifica", "Martín-Barbero (1987): las mediaciones"],
+    teoria: ["Hall (1980): el público decodifica", "Orozco Gómez (1996): interpreta y negocia", "Martín-Barbero (1987): las mediaciones"],
     antecedentes: [
       "Alarcón-Llontop et al. (2025)",
       "Gómez Bellido y Martínez García (2026)",
       "Maguiña-Ballón y Chávez-Somoza (2024)",
+      "Gómez-Puertas et al. (2023)",
     ],
     sintesis:
       "Los tres vértices coinciden en que la recepción es activa y depende del contexto. Lo que aporta esta investigación es que, en el caso peruano estudiado, la negociación se hace rasgo por rasgo y cambia según el formato de la producción.",
@@ -33,8 +34,8 @@ const items: Item[] = [
     clave: "o1",
     corto: "Objetivo 1",
     cima: "Cuidadora, conflictiva, luchadora y mujer común; el castigo de Francesca está en su caracterización.",
-    teoria: ["Garrido y Zaptsi (2021): taxonomía neoarquetípica"],
-    antecedentes: ["Alarcón-Llontop et al. (2025): la ficción peruana diversifica personajes, pero le falta complejidad"],
+    teoria: ["Garrido y Zaptsi (2021): taxonomía neoarquetípica", "Beauvoir, Friedan, Wolf, Mulvey, Berger y Tuchman: roles, cuerpo y mirada", "Cuenca Orellana (2022): de lo prefeminista a lo postfeminista"],
+    antecedentes: ["Alarcón-Llontop et al. (2025): complejidad de los personajes", "Bartoletti (2026): poder y feminidad", "Morales Pino (2022): tensiones de género"],
     sintesis:
       "Los arquetipos tradicionales siguen presentes y conviven con modelos nuevos. El aporte de esta investigación es que los participantes no solo los reconocieron: también los cuestionaron con argumentos cercanos a los de las autoras del marco teórico.",
   },
@@ -42,8 +43,8 @@ const items: Item[] = [
     clave: "o2",
     corto: "Objetivo 2",
     cima: "Vestuario, música y escenarios fijan el rol y la clase; el humor vuelve aceptables ciertos límites.",
-    teoria: ["Casetti y Di Chio (1991): los códigos no son azarosos", "Barthes (1977): denotación y connotación"],
-    antecedentes: ["Alarcón-Llontop et al. (2025): límites narrativos en la construcción de personajes"],
+    teoria: ["Casetti y Di Chio (1991): los códigos no son azarosos", "Barthes (1977): denotación y connotación", "Berger (2000) y Mulvey (1975): la apariencia comunica"],
+    antecedentes: ["Alarcón-Llontop et al. (2025): límites narrativos de los personajes", "Bobaru (2025): el viaje de la heroína (estudio literario; comparación de ideas)"],
     sintesis:
       "La teoría se confirma por completo. El aporte nuevo es el humor como recurso que vuelve aceptables ciertos límites narrativos, un punto poco explorado en los antecedentes que podría profundizarse en estudios futuros.",
   },
@@ -61,9 +62,9 @@ const items: Item[] = [
     corto: "Objetivo 4",
     cima: "Empatía con la película, rechazo hacia la serie; el rechazo pasa de la incomodidad a la valoración crítica.",
     teoria: ["Ang (1985): lo real emocional", "Livingstone (1998): emoción y recepción", "Hall (1980) y Morley (1996): negociación"],
-    antecedentes: [],
+    antecedentes: ["Weber et al. (2025): los modelos idealizados en redes afectan el ánimo; aquí se los cuestionó (comparación cautelosa)"],
     sintesis:
-      "La teoría respalda que la emoción es parte de la interpretación: primero se siente y luego se juzga. En este grupo predominó una mirada crítica y no una admiración por los modelos de mujer.",
+      "La teoría respalda que la emoción es parte de la interpretación. El antecedente no se confirma ni se refuta, pero deja un contraste útil: frente a modelos idealizados que pueden afectar, este grupo respondió con cuestionamiento.",
   },
   {
     clave: "o5",
@@ -73,6 +74,7 @@ const items: Item[] = [
     antecedentes: [
       "Maguiña-Ballón y Chávez-Somoza (2024): mirada crítica de los jóvenes limeños",
       "Gómez Bellido y Martínez García (2026): expectativas sociales que cambian con el tiempo",
+      "Gómez-Puertas et al. (2023): no comparable con este grupo",
     ],
     sintesis:
       "La teoría y los antecedentes coinciden en que la recepción está condicionada por la historia previa y el entorno. La variable socioeconómica queda como limitación del grupo estudiado.",
@@ -82,7 +84,7 @@ const items: Item[] = [
     corto: "Objetivo 6",
     cima: "Conversación en familia, con amigas y en la universidad; casi sin prácticas digitales.",
     teoria: ["De Certeau (1996): el público usa y adapta lo que recibe", "Jenkins (2008): circulación en internet (no confirmada en este grupo)"],
-    antecedentes: [],
+    antecedentes: ["García-Vega y De la Fuente Prieto (2022): comunidades de fans en redes (no observadas en este grupo)"],
     sintesis:
       "La teoría de la apropiación se confirma en lo cotidiano, pero la dimensión digital que describe Jenkins (2008) no se confirma en este grupo. Lo que sí se puede afirmar es que la circulación de significados se dio en espacios cercanos.",
   },
