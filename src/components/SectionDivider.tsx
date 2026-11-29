@@ -1,26 +1,36 @@
 type SectionDividerProps = {
   fill: string;
   flip?: boolean;
+  /** "bottom" (por defecto) cierra la sección; "top" abre la sección con el color de la anterior. */
+  position?: "bottom" | "top";
 };
 
 /**
- * A diagonal edge placed at the bottom of a section, painted in the color
- * of the section that follows. Breaks up the stacked-rectangle feel of a
- * plain one-page scroll.
+ * Borde ondulado entre secciones, pintado con el color de la sección
+ * vecina. Reemplaza el corte diagonal por una curva suave para que el
+ * paso de una sección a otra se sienta continuo y no brusco.
  */
-export default function SectionDivider({ fill, flip = false }: SectionDividerProps) {
+export default function SectionDivider({
+  fill,
+  flip = false,
+  position = "bottom",
+}: SectionDividerProps) {
+  const isTop = position === "top";
   return (
     <div
-      className="absolute bottom-0 left-0 right-0 h-10 sm:h-16 pointer-events-none"
+      className={`absolute left-0 right-0 h-12 sm:h-20 pointer-events-none ${
+        isTop ? "top-0 rotate-180" : "bottom-0"
+      }`}
       aria-hidden="true"
     >
       <svg
-        viewBox="0 0 100 10"
+        viewBox="0 0 1440 100"
         preserveAspectRatio="none"
-        className="w-full h-full"
+        className="w-full h-full block"
+        style={flip ? { transform: "scaleX(-1)" } : undefined}
       >
-        <polygon
-          points={flip ? "0,10 100,10 0,0" : "0,10 100,10 100,0"}
+        <path
+          d="M0,100 L0,62 C180,18 360,8 560,34 C780,64 980,82 1180,52 C1290,36 1380,30 1440,38 L1440,100 Z"
           fill={fill}
         />
       </svg>

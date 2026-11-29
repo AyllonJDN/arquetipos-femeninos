@@ -12,31 +12,30 @@ type RevealProps = {
 };
 
 const variants = {
-  up: { y: 36, x: 0, scale: 1 },
-  left: { y: 0, x: -48, scale: 1 },
-  right: { y: 0, x: 48, scale: 1 },
-  scale: { y: 0, x: 0, scale: 0.85 },
+  up: { y: 28, x: 0, scale: 1 },
+  left: { y: 0, x: -36, scale: 1 },
+  right: { y: 0, x: 36, scale: 1 },
+  scale: { y: 0, x: 0, scale: 0.92 },
 };
 
 /**
- * Wraps content so it animates into place the first time it scrolls into
- * view. Keeps every section of the one-pager from feeling like a static
- * document — content drifts and fades in as the visitor scrolls.
+ * Hace que el contenido entre suavemente (desplazamiento, desenfoque y
+ * fundido) la primera vez que aparece al hacer scroll.
  */
 export default function Reveal({
   children,
   className,
   delay = 0,
   direction = "up",
-  duration = 0.6,
+  duration = 0.75,
 }: RevealProps) {
   const offset = variants[direction];
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, ...offset }}
-      whileInView={{ opacity: 1, y: 0, x: 0, scale: 1 }}
-      viewport={{ once: true, amount: 0.25 }}
+      initial={{ opacity: 0, filter: "blur(6px)", ...offset }}
+      whileInView={{ opacity: 1, filter: "blur(0px)", y: 0, x: 0, scale: 1 }}
+      viewport={{ once: true, amount: 0.2 }}
       transition={{ duration, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}

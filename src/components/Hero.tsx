@@ -54,7 +54,7 @@ export default function Hero() {
             width={220}
             height={220}
             rounded="full"
-            className="w-44 h-44 sm:w-56 sm:h-56 border-4 border-acento/40 shadow-[0_0_60px_-10px] shadow-acento/40"
+            className="w-44 h-44 sm:w-56 sm:h-56 border-4 border-acento/40 shadow-[0_0_60px_-10px] shadow-acento/40 animate-pulse-ring"
           />
         </motion.div>
 
@@ -98,24 +98,32 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.45 }}
-            className="text-sm text-white/60 italic mb-8 -mt-6"
+            className="text-sm text-white/60 mb-8 -mt-6"
           >
-            De parte del p4p4sit0 de Jesús, ahora tendrás que darle su premio.
-            ♥
+            Universidad San Ignacio de Loyola · Facultad de Comunicación · Lima, 2026
           </motion.p>
           <motion.a
             href="#introduccion"
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.5 }}
-            whileHover={{ scale: 1.04, backgroundColor: "#345d85" }}
+            whileHover={{ scale: 1.05, backgroundColor: "#345d85", boxShadow: "0 10px 30px -8px rgba(62,107,153,0.8)" }}
             whileTap={{ scale: 0.97 }}
-            className="inline-block bg-acento text-white font-sans font-semibold px-6 py-3 rounded-lg"
+            className="sheen inline-block bg-acento text-white font-sans font-semibold px-6 py-3 rounded-lg"
           >
             Ver la investigación ↓
           </motion.a>
         </div>
       </div>
+
+      <a
+        href="#introduccion"
+        aria-label="Bajar a la introducción"
+        className="hidden sm:flex absolute bottom-24 left-1/2 -translate-x-1/2 flex-col items-center gap-1 text-white/50 hover:text-white transition-colors animate-bob"
+      >
+        <span className="text-[10px] uppercase tracking-[0.25em]">Desliza</span>
+        <span className="block w-px h-8 bg-gradient-to-b from-white/60 to-transparent" />
+      </a>
 
       <SectionDivider fill="#f4f6f8" />
     </section>
